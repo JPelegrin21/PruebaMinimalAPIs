@@ -1,0 +1,6 @@
+@PruebaMinimalAPIs_HostAddress = http://localhost:5189
+
+GET {{PruebaMinimalAPIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
